@@ -18,6 +18,9 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <!-- /share -->
+  <link rel="preload" href="fonts/bellefair-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/albert-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="scene.js" as="script">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -31,6 +34,8 @@
     <div class="hero-act"><a class="button edge" href="collections.html">Browse designs</a></div>
     <label class="slider"><span class="sr">Move the line between the drawing and the finished ring</span><input type="range" min="8" max="92" value="50" id="split"></label>
     <div class="split-line" aria-hidden="true"><i></i></div>
+    <div class="mid"><h2>One ring, four parts</h2><p>We design, cast and set all of them in the same workshop.</p></div>
+    <ol class="parts"><li><b>Centre diamond</b><span>Matched for size and colour</span></li><li><b>Setting</b><span>Six prongs hold the stone</span></li><li><b>Shoulder diamonds</b><span>Eleven on each side</span></li><li><b>Band</b><span>9, 14 or 18 karat gold</span></li></ol>
     <div class="second"><h2>One roof, from first sketch to final polish</h2><p>Our designers and our workshop work side by side, in 9, 14 and 18 karat gold. Send us a design number or your own idea.</p><a class="button white" href="manufacturing.html">See how we make it</a></div>
   </div>
 </div>
@@ -42,10 +47,10 @@
   <div class="head"><h2>Start with these</h2><a class="link" href="collections.html">See all designs</a></div>
   <ul class="grid four" id="featured"></ul>
 </section>
-<section class="dark"><div class="wrap block split-text">
+<section class="dark"><div class="wrap block"><div class="picks" id="picks" aria-hidden="true"></div><div class="split-text">
   <h2>Pick ten designs. Send one message.</h2>
   <div><p>Add designs to your enquiry list as you browse. Choose the karat, gold colour and quantity for each, then send the whole list on WhatsApp.</p><p>No account needed.</p><a class="button white" href="collections.html">Start your list</a></div>
-</div></section>
+</div></div></section>
 </main>
 <footer id="site-foot"></footer>
 <noscript><p class="wrap">Please turn on JavaScript to see the designs.</p></noscript>
